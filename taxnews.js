@@ -1,12 +1,18 @@
 window.TAX_NEWS = {
-  "updated": "2026-11-28 08:30",
+  "updated": "2026-11-29 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "地價稅有辦理約定轉帳者請預留存款",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/lWJlKBn",
+      "date": "2026-11-29",
+      "source": "基隆市稅務局"
     },
     {
       "title": "地價稅、房屋稅繳納期間及課稅期間大不同",
@@ -83,12 +89,6 @@ window.TAX_NEWS = {
     {
       "title": "財稅局總局及三分局雲端發票闖關活動",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/kBPJlWA",
-      "date": "2026-11-26",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "住家用房屋作為專供網路銷售營業登記，房屋稅會改課營業用稅率嗎？",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/ZOB5wR6",
       "date": "2026-11-26",
       "source": "屏東縣政府財稅局"
     }
