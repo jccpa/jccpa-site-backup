@@ -1,12 +1,24 @@
 window.TAX_NEWS = {
-  "updated": "2026-11-29 08:30",
+  "updated": "2026-11-30 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "繼承房屋記得要在3月22日前申請自住，才能享有優惠",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/56LJ9P3",
+      "date": "2026-11-30",
+      "source": "臺南市政府財政稅務局新營分局"
+    },
+    {
+      "title": "基隆市稅務局以簡訊提醒尚未繳納地價稅民眾",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/QYlAD3x",
+      "date": "2026-11-30",
+      "source": "基隆市稅務局"
     },
     {
       "title": "地價稅有辦理約定轉帳者請預留存款",
@@ -79,18 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/OjBb3zB",
       "date": "2026-11-26",
       "source": "臺南市政府財政稅務局佳里分局"
-    },
-    {
-      "title": "居留證也適用！房屋稅可享自住用優惠稅率",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/0kzY5K7",
-      "date": "2026-11-26",
-      "source": "臺中市政府地方稅務局大屯分局"
-    },
-    {
-      "title": "財稅局總局及三分局雲端發票闖關活動",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/kBPJlWA",
-      "date": "2026-11-26",
-      "source": "屏東縣政府財稅局"
     }
   ]
 };
