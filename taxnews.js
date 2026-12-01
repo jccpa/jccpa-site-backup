@@ -1,12 +1,24 @@
 window.TAX_NEWS = {
-  "updated": "2026-11-30 08:30",
+  "updated": "2026-12-01 08:03",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "地價稅繳納期限至11月30日 逾期加徵滯納金",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/A6vqKMB",
+      "date": "2026-11-30",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "115年地價稅繳納期限至11月30日，逾期將加徵滯納金!",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/gG6KrgN",
+      "date": "2026-11-30",
+      "source": "桃園市政府地方稅務局"
     },
     {
       "title": "繼承房屋記得要在3月22日前申請自住，才能享有優惠",
@@ -19,6 +31,24 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/QYlAD3x",
       "date": "2026-11-30",
       "source": "基隆市稅務局"
+    },
+    {
+      "title": "借名登記土地於返還登記時須申報土地增值稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/wvDzbe",
+      "date": "2026-11-30",
+      "source": "臺中市政府地方稅務局東山分局"
+    },
+    {
+      "title": "地價稅採「縣市總歸戶」!同一縣市無論有幾筆土地納稅人只會收到1張地價稅稅單",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/xQlVlbZ",
+      "date": "2026-11-30",
+      "source": "新竹縣政府稅務局竹東分局"
+    },
+    {
+      "title": "老屋拆除別忘了申報註銷稅籍！小心影響房屋稅優惠及全國持有戶數計算",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/mgnNGwR",
+      "date": "2026-11-30",
+      "source": "新竹縣政府稅務局"
     },
     {
       "title": "地價稅有辦理約定轉帳者請預留存款",
@@ -45,6 +75,12 @@ window.TAX_NEWS = {
       "source": "苗栗縣政府稅務局"
     },
     {
+      "title": "農地遭法院拍賣也能不課徵土地增值稅？把握30日申請期限！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zn1JYZo",
+      "date": "2026-11-27",
+      "source": "桃園市政府地方稅務局"
+    },
+    {
       "title": "無償供公眾通行之法定空地經指定為道路用地 可申請免徵地價稅",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/A0n9YEj",
       "date": "2026-11-27",
@@ -55,42 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/1ABDNVn",
       "date": "2026-11-27",
       "source": "臺中市政府地方稅務局豐原分局"
-    },
-    {
-      "title": "115年地價稅繳納期限將至 請善用多元管道如期繳納",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/NoApO5R",
-      "date": "2026-11-27",
-      "source": "新竹縣政府稅務局"
-    },
-    {
-      "title": "稅捐處11月29日邀您來「高雄市立圖書總館」捐發票做公益",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/vKrvJLq",
-      "date": "2026-11-27",
-      "source": "高雄市稅捐稽徵處"
-    },
-    {
-      "title": "換屋省荷包！善用土地增值稅重購退稅，減輕購屋負擔",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/RYb88wn",
-      "date": "2026-11-26",
-      "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "相鄰房屋打通使用 符合條件可適用自住稅率",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/pEZoYDx",
-      "date": "2026-11-26",
-      "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "115年地價稅繳納期限至11月30日止 提醒民眾如期繳納",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/n3Wp35Q",
-      "date": "2026-11-26",
-      "source": "臺北市稅捐稽徵處"
-    },
-    {
-      "title": "農業用地移轉也取得農業用地作農業使用證明書，為什麼仍應課徵土地增值稅？",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/OjBb3zB",
-      "date": "2026-11-26",
-      "source": "臺南市政府財政稅務局佳里分局"
     }
   ]
 };
