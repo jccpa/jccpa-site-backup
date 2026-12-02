@@ -1,12 +1,36 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-01 08:30",
+  "updated": "2026-12-02 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "桃園「稅籍及地籍異動即時通」一站式服務再升級！12月1日起擴大服務據點一紙雙申請",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/WKoo8Gw",
+      "date": "2026-12-01",
+      "source": "桃園市政府地方稅務局"
+    },
+    {
+      "title": "「稅來應援、猿氣十足」活動，一起看球賽、玩租稅！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/kJDK5mQ",
+      "date": "2026-12-01",
+      "source": "桃園市政府地方稅務局"
+    },
+    {
+      "title": "12月土地移轉，把握土地增值稅申報「30日黃金期」！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/bRPe7wA",
+      "date": "2026-12-01",
+      "source": "宜蘭縣政府財政稅務局"
+    },
+    {
+      "title": "繼承沒有建物所有權狀之房屋，記得申請納稅義務人名義變更",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Rw8j3P6",
+      "date": "2026-12-01",
+      "source": "臺中市政府地方稅務局豐原分局"
     },
     {
       "title": "地價稅繳納期限至11月30日 逾期加徵滯納金",
@@ -67,30 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/rMjP63",
       "date": "2026-11-27",
       "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "稅務局「2027苗栗桐樂稅三角桌曆」開始兌換囉",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/NnZELe2",
-      "date": "2026-11-27",
-      "source": "苗栗縣政府稅務局"
-    },
-    {
-      "title": "農地遭法院拍賣也能不課徵土地增值稅？把握30日申請期限！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zn1JYZo",
-      "date": "2026-11-27",
-      "source": "桃園市政府地方稅務局"
-    },
-    {
-      "title": "無償供公眾通行之法定空地經指定為道路用地 可申請免徵地價稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/A0n9YEj",
-      "date": "2026-11-27",
-      "source": "基隆市稅務局"
-    },
-    {
-      "title": "3/1至6/30興建房屋併入次期課徵，房屋稅最多繳納16個月",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/1ABDNVn",
-      "date": "2026-11-27",
-      "source": "臺中市政府地方稅務局豐原分局"
     }
   ]
 };
