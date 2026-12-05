@@ -1,10 +1,46 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-04 08:30",
+  "updated": "2026-12-05 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
+      "date": "2026-12-05",
+      "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "農地持續耕作不一定免徵地價稅！公共設施是否完竣是關鍵",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zmnMqG6",
+      "date": "2026-12-04",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "捐發票、送愛心！北市稅處2027年限量稅務桌曆帶您漫遊臺北12區",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/P0Y6PnD",
+      "date": "2026-12-04",
+      "source": "臺北市稅捐稽徵處"
+    },
+    {
+      "title": "工程合約金額含稅，二家以上承包商共同承攬 印花稅節稅技巧報你知",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/J19BM1J",
+      "date": "2026-12-04",
+      "source": "臺南市政府財政稅務局新化分局"
+    },
+    {
+      "title": "農地違規使用遭列管 再移轉時恐須繳納土地增值稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/YN8pBnl",
+      "date": "2026-12-04",
+      "source": "臺中市政府地方稅務局"
+    },
+    {
+      "title": "恐龍出沒!米食DIY、夢幻泡泡秀12/6霧峰區「台中市民野餐日」中市地稅局邀您全家同樂！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/eOBNjMw",
+      "date": "2026-12-04",
+      "source": "臺中市政府地方稅務局"
+    },
+    {
+      "title": "植牙、雷射、醫美等自費收據，診所應依法繳納印花稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/qNr2gl6",
       "date": "2026-12-04",
       "source": "新竹縣政府稅務局"
     },
@@ -55,42 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/YQDJezr",
       "date": "2026-12-02",
       "source": "臺中市政府地方稅務局"
-    },
-    {
-      "title": "工廠營業用房屋稅也能省！只須符合3要件，房屋減半有撇步",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/QPP7e6l",
-      "date": "2026-12-02",
-      "source": "新竹縣政府稅務局"
-    },
-    {
-      "title": "年底移轉土地，土地增值稅訂約日及申報日是關鍵",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Bq0Y5Pq",
-      "date": "2026-12-02",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "同性婚姻家庭也能享房屋稅及地價稅租稅優惠",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/eAoakeV",
-      "date": "2026-12-02",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "無紙化電子契約應依法繳納印花稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/8W56qYk",
-      "date": "2026-12-02",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "12月4日稅捐處在蓬萊商港區大港迴聲及水花園辦理租稅宣導活動",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/lPk1RvA",
-      "date": "2026-12-02",
-      "source": "高雄市稅捐稽徵處"
-    },
-    {
-      "title": "稅捐處12月5日結合高雄市旗山區旗山國民小學「129周年校慶活動」辦理租稅宣導歡迎大家踴躍參加",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/KqmQPgj",
-      "date": "2026-12-02",
-      "source": "高雄市稅捐稽徵處"
     }
   ]
 };
