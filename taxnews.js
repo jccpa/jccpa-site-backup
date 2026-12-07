@@ -1,5 +1,5 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-07 08:14",
+  "updated": "2026-12-07 08:30",
   "count": 15,
   "news": [
     {
