@@ -1,12 +1,30 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-07 08:30",
+  "updated": "2026-12-08 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "迎接2027年！地方稅務局「捐發票換新曆」活動熱鬧登場",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Drk73wD",
+      "date": "2026-12-07",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "農地恢復農業使用，可申請課徵田賦！今年申請期限至12月31日止，保障自身租稅權益不可不知！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3noOenz",
+      "date": "2026-12-07",
+      "source": "臺南市政府財政稅務局安南分局"
+    },
+    {
+      "title": "出租房屋稅優惠需注意！租約到期續租或改租應於開徵前40日內重新申請",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3nAR8mp",
+      "date": "2026-12-07",
+      "source": "臺中市政府地方稅務局大智分局"
     },
     {
       "title": "農地持續耕作不一定免徵地價稅！公共設施是否完竣是關鍵",
@@ -73,24 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/n367YYE",
       "date": "2026-12-02",
       "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "山海為幕，藝文無稅—臺東首個非六都縣市完成娛樂稅自治條例修法",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/aYjEWmZ",
-      "date": "2026-12-02",
-      "source": "臺東縣稅務局"
-    },
-    {
-      "title": "「島嶼歌詩~梵心墨韻：倪一正、盧周良雙人書法聯展」將於稅務大樓文心藝廊展出",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/YQDJezr",
-      "date": "2026-12-02",
-      "source": "臺中市政府地方稅務局"
-    },
-    {
-      "title": "工廠營業用房屋稅也能省！只須符合3要件，房屋減半有撇步",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/QPP7e6l",
-      "date": "2026-12-02",
-      "source": "新竹縣政府稅務局"
     }
   ]
 };
