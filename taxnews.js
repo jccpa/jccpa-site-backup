@@ -1,10 +1,46 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-11 08:30",
+  "updated": "2026-12-12 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
+      "date": "2026-12-12",
+      "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "取得中華民國居留證車主免徵使用牌照稅規定放寬，三大重點報您知",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/6Mox2mK",
+      "date": "2026-12-11",
+      "source": "臺南市政府財政稅務局"
+    },
+    {
+      "title": "供營業用房屋變自住，房屋稅要省稅申報關鍵日",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/b9xQWl9",
+      "date": "2026-12-11",
+      "source": "臺南市政府財政稅務局"
+    },
+    {
+      "title": "今年地價稅繳了嗎？請確認扣款或儘速補繳！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Jwz706Y",
+      "date": "2026-12-11",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "車輛停駛、過戶同一天辦理 小心牌照稅沒自動退！車主記得這樣做",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Y1peO3l",
+      "date": "2026-12-11",
+      "source": "臺中市政府地方稅務局"
+    },
+    {
+      "title": "經拍賣取得之車輛須繳清滯欠牌照稅及罰鍰，始可辦理過戶",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Wp6o5Pm",
+      "date": "2026-12-11",
+      "source": "臺中市政府地方稅務局豐原分局"
+    },
+    {
+      "title": "竹縣稅務局115年「稅藝撕貼玩創意」租稅藝術創作比賽得獎名單出爐！紙片拼貼展創意，租稅知識也能很有藝思！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zZa1qZ1",
       "date": "2026-12-11",
       "source": "新竹縣政府稅務局"
     },
@@ -55,42 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/pVnWOrx",
       "date": "2026-12-10",
       "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "身障者有駕照無車輛，放寬免徵使用牌照稅條件",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Zo3xlLR",
-      "date": "2026-12-10",
-      "source": "臺中市政府地方稅務局豐原分局"
-    },
-    {
-      "title": "未繳牌照稅就上路？小心補稅又挨罰！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/v1PBv6K",
-      "date": "2026-12-10",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "農地恢復農用申請課徵田賦，年底前申請即可自當年適用",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/YbQKbkl",
-      "date": "2026-12-10",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "多元管道任你選，繳稅便利又安全",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/8nKOAk",
-      "date": "2026-12-10",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "房地遭查封拍賣分配不足受償之欠稅仍應繳納",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/9BEp9k7",
-      "date": "2026-12-10",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "車輛欠稅或無有效牌照，使用道路將受罰！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zOqqbvx",
-      "date": "2026-12-09",
-      "source": "花蓮縣地方稅務局"
     }
   ]
 };
