@@ -1,12 +1,42 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-14 08:30",
+  "updated": "2026-12-15 08:31",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "出租土地無償取得房屋？財稅局提醒：應依買賣稅率申報繳納契稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/nNM177Y",
+      "date": "2026-12-15",
+      "source": "臺南市政府財政稅務局安南分局"
+    },
+    {
+      "title": "同時出售多處自用住宅用地，符合條件可享土地增值稅優惠稅率10%。",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/nrM3w7Y",
+      "date": "2026-12-14",
+      "source": "臺南市政府財政稅務局佳里分局"
+    },
+    {
+      "title": "繼承未辦保存登記房屋請記得辦理房屋納稅人更名",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/QxMKmEp",
+      "date": "2026-12-14",
+      "source": "臺中市政府地方稅務局東勢分局"
+    },
+    {
+      "title": "車輛號牌隨意拆換會被罰，免稅車也不例外！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/mQv2wKj",
+      "date": "2026-12-14",
+      "source": "高雄市稅捐稽徵處"
+    },
+    {
+      "title": "高市修訂娛樂稅條例 挺藝文運動、活絡在地消費",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/jPOlpjQ",
+      "date": "2026-12-14",
+      "source": "高雄市稅捐稽徵處"
     },
     {
       "title": "取得中華民國居留證車主免徵使用牌照稅規定放寬，三大重點報您知",
@@ -61,36 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3p8R9nV",
       "date": "2026-12-10",
       "source": "臺中市政府地方稅務局"
-    },
-    {
-      "title": "校園辦活動免煩惱！藝文展演與競技比賽等活動全面免徵娛樂稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3oDxrwp",
-      "date": "2026-12-10",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "115年12月12日財稅局潮州分局於屏東縣枋寮鄉僑德國民小學設攤辦理租稅及菸酒法令宣導活動",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/nm9ZRMp",
-      "date": "2026-12-10",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "移轉持有土地超過20年以上且超過最低稅率（即20%）者，可享有長期持有土地增值稅減徵優惠",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/z1VpVRo",
-      "date": "2026-12-10",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "地價稅逾期未繳可至財稅局補單刷卡繳納",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Nz0mg82",
-      "date": "2026-12-10",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "115年12月19日財稅局潮州分局於屏東縣潮州鎮光春國民小學設攤辦理租稅及菸酒法令宣導活動",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/pVnWOrx",
-      "date": "2026-12-10",
-      "source": "屏東縣政府財稅局"
     }
   ]
 };
