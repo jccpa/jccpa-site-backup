@@ -1,18 +1,60 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-15 08:31",
+  "updated": "2026-12-16 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "繼承未辦保存登記房屋 記得辦理納稅人名義變更",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/VwG8EDL",
+      "date": "2026-12-15",
+      "source": "花蓮縣地方稅務局"
     },
     {
       "title": "出租土地無償取得房屋？財稅局提醒：應依買賣稅率申報繳納契稅",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/nNM177Y",
       "date": "2026-12-15",
       "source": "臺南市政府財政稅務局安南分局"
+    },
+    {
+      "title": "愛心辦稅貼心便民，低收入户房屋主動免徵房屋稅喔！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/NL9e1Jx",
+      "date": "2026-12-15",
+      "source": "屏東縣政府財稅局"
+    },
+    {
+      "title": "115年12月22日結合恆春國小「感恩惜福跳蚤市場」活動辦理租稅設攤宣導",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/vEjNMpe",
+      "date": "2026-12-15",
+      "source": "屏東縣政府財稅局"
+    },
+    {
+      "title": "宜蘭縣政府財政稅務局羅東分局要搬家了 自115年12月21日起宜蘭縣第二行政中心見!",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/1qVkMDN",
+      "date": "2026-12-15",
+      "source": "宜蘭縣政府財政稅務局"
+    },
+    {
+      "title": "增建房屋或使用情形變更應主動申報以免受罰",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/VpoW1q",
+      "date": "2026-12-15",
+      "source": "臺中市政府地方稅務局東勢分局"
+    },
+    {
+      "title": "12/19「星星向學 來社大當同學」租稅及菸酒法令宣導",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/QAr7GBr",
+      "date": "2026-12-15",
+      "source": "屏東縣政府財稅局"
+    },
+    {
+      "title": "農業用地作道路使用，是否符合非都市公設地徵收前移轉免徵規定?",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/RQ0k65O",
+      "date": "2026-12-15",
+      "source": "屏東縣政府財稅局"
     },
     {
       "title": "同時出售多處自用住宅用地，符合條件可享土地增值稅優惠稅率10%。",
@@ -49,48 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/b9xQWl9",
       "date": "2026-12-11",
       "source": "臺南市政府財政稅務局"
-    },
-    {
-      "title": "今年地價稅繳了嗎？請確認扣款或儘速補繳！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Jwz706Y",
-      "date": "2026-12-11",
-      "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "車輛停駛、過戶同一天辦理 小心牌照稅沒自動退！車主記得這樣做",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Y1peO3l",
-      "date": "2026-12-11",
-      "source": "臺中市政府地方稅務局"
-    },
-    {
-      "title": "經拍賣取得之車輛須繳清滯欠牌照稅及罰鍰，始可辦理過戶",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Wp6o5Pm",
-      "date": "2026-12-11",
-      "source": "臺中市政府地方稅務局豐原分局"
-    },
-    {
-      "title": "竹縣稅務局115年「稅藝撕貼玩創意」租稅藝術創作比賽得獎名單出爐！紙片拼貼展創意，租稅知識也能很有藝思！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zZa1qZ1",
-      "date": "2026-12-11",
-      "source": "新竹縣政府稅務局"
-    },
-    {
-      "title": "取得不課徵土地增值稅之農地後未持續作農業使用　再移轉時要課稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/mgvvkm9",
-      "date": "2026-12-10",
-      "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "法院拍賣土地申請按自用住宅用地稅率課徵土地增值稅，應由原土地所有權人為之。",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/ooJBVNL",
-      "date": "2026-12-10",
-      "source": "桃園市政府地方稅務局楊梅分局"
-    },
-    {
-      "title": "欠稅遭禁止財產處分，仍可移送強制執行扣押薪資或存款",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3p8R9nV",
-      "date": "2026-12-10",
-      "source": "臺中市政府地方稅務局"
     }
   ]
 };
