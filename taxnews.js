@@ -1,12 +1,30 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-16 08:30",
+  "updated": "2026-12-17 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "公路養管費與使用牌照稅  性質及主管機關均不同",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zVKNVee",
+      "date": "2026-12-16",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "工程契約簽約地決定印花稅歸屬 得標廠商應依規定辦理申報繳納",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/xVWrMx2",
+      "date": "2026-12-16",
+      "source": "嘉義縣財政稅務局"
+    },
+    {
+      "title": "車牌遭竊速報警，稅務權益有保障",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/ZP06KYr",
+      "date": "2026-12-16",
+      "source": "臺中市政府地方稅務局"
     },
     {
       "title": "繼承未辦保存登記房屋 記得辦理納稅人名義變更",
@@ -73,24 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/mQv2wKj",
       "date": "2026-12-14",
       "source": "高雄市稅捐稽徵處"
-    },
-    {
-      "title": "高市修訂娛樂稅條例 挺藝文運動、活絡在地消費",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/jPOlpjQ",
-      "date": "2026-12-14",
-      "source": "高雄市稅捐稽徵處"
-    },
-    {
-      "title": "取得中華民國居留證車主免徵使用牌照稅規定放寬，三大重點報您知",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/6Mox2mK",
-      "date": "2026-12-11",
-      "source": "臺南市政府財政稅務局"
-    },
-    {
-      "title": "供營業用房屋變自住，房屋稅要省稅申報關鍵日",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/b9xQWl9",
-      "date": "2026-12-11",
-      "source": "臺南市政府財政稅務局"
     }
   ]
 };
