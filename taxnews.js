@@ -1,12 +1,36 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-18 08:31",
+  "updated": "2026-12-20 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "房東看過來！3月22日前申報出租達標 輕鬆享有優惠房屋稅率",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3WQBVZp",
+      "date": "2026-12-18",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "稅務服務零距離！臺南財稅局「稅務視訊雲」申辦免奔波",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/GzlqNom",
+      "date": "2026-12-18",
+      "source": "臺南市政府財政稅務局"
+    },
+    {
+      "title": "「形意之境」將於稅務大樓文心藝廊展出",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Gp60jBV",
+      "date": "2026-12-18",
+      "source": "臺中市政府地方稅務局"
+    },
+    {
+      "title": "地價稅11月開徵已結束，納稅義務人如未收到繳款書，有常見三原因",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/5lroPYK",
+      "date": "2026-12-18",
+      "source": "臺中市政府地方稅務局沙鹿分局"
     },
     {
       "title": "地價稅逾期免奔波，線上補繳真便利",
@@ -67,30 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/18oMvLk",
       "date": "2026-12-17",
       "source": "高雄市稅捐稽徵處"
-    },
-    {
-      "title": "契稅申報填寫附聯可同步申請房屋稅自住稅率",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/je8brOJ",
-      "date": "2026-12-17",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "尚未繳納115年地價稅民眾請儘速繳納",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/KVqke6V",
-      "date": "2026-12-17",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "拍賣取得房屋請於30日內申報契稅以免逾期加徵怠報金",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/mRLb5YP",
-      "date": "2026-12-17",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "土地移轉應先繳清地價稅欠稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/NbD8Ve3",
-      "date": "2026-12-17",
-      "source": "彰化縣地方稅務局"
     }
   ]
 };
