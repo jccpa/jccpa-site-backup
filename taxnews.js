@@ -1,12 +1,18 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-20 08:30",
+  "updated": "2026-12-21 08:13",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "本網站自115年12月24日(四)17:00至12月27日(日)23:00，配合國稅主機維護作業，屆時「電子稅務文件」、「線上查調」國稅相關申辦項目將無法使用，如急需相關文件，請先行線上或臨櫃辦理，不便之處敬請見諒。",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/WpNL9vm",
+      "date": "2026-12-21",
+      "source": "財政部財政資訊中心"
     },
     {
       "title": "房東看過來！3月22日前申報出租達標 輕鬆享有優惠房屋稅率",
@@ -83,12 +89,6 @@ window.TAX_NEWS = {
     {
       "title": "發票存雲端 聖誕袋著走！高市稅送聖誕好禮～",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Dqj5Qw2",
-      "date": "2026-12-17",
-      "source": "高雄市稅捐稽徵處"
-    },
-    {
-      "title": "免稅車移用車輛牌照也會被處罰鍰",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/18oMvLk",
       "date": "2026-12-17",
       "source": "高雄市稅捐稽徵處"
     }
