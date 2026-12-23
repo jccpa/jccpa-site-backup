@@ -1,10 +1,34 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-22 08:30",
+  "updated": "2026-12-23 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
+      "date": "2026-12-23",
+      "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "同時出售多處自用住宅用地，也有機會適用土地增值稅10%優惠稅率！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/ppZVxnx",
+      "date": "2026-12-22",
+      "source": "臺中市政府地方稅務局沙鹿分局"
+    },
+    {
+      "title": "檢舉逃漏稅，高市稅處提醒掌握四重點！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/1a0xnLg",
+      "date": "2026-12-22",
+      "source": "高雄市稅捐稽徵處"
+    },
+    {
+      "title": "重複繳稅不用驚，自動退稅真貼心",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/PxkQqag",
+      "date": "2026-12-22",
+      "source": "高雄市稅捐稽徵處"
+    },
+    {
+      "title": "竹縣稅務局115年「租稅FUN學不打烊」得獎名單出爐！恭喜幸運得主！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/qNRVeMz",
       "date": "2026-12-22",
       "source": "新竹縣政府稅務局"
     },
@@ -67,30 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/aVNvExK",
       "date": "2026-12-21",
       "source": "宜蘭縣政府財政稅務局"
-    },
-    {
-      "title": "不可不知的換屋節稅小確幸",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/VnZ0wgQ",
-      "date": "2026-12-21",
-      "source": "新竹縣政府稅務局竹東分局"
-    },
-    {
-      "title": "房東看過來！3月22日前申報出租達標 輕鬆享有優惠房屋稅率",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3WQBVZp",
-      "date": "2026-12-18",
-      "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "稅務服務零距離！臺南財稅局「稅務視訊雲」申辦免奔波",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/GzlqNom",
-      "date": "2026-12-18",
-      "source": "臺南市政府財政稅務局"
-    },
-    {
-      "title": "「形意之境」將於稅務大樓文心藝廊展出",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Gp60jBV",
-      "date": "2026-12-18",
-      "source": "臺中市政府地方稅務局"
     }
   ]
 };
