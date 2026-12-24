@@ -1,12 +1,30 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-23 08:30",
+  "updated": "2026-12-24 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "不服核定稅捐要把握復查期限 以免喪失權益",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/rxD5o6q",
+      "date": "2026-12-23",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "大樓住戶互換停車位，持分不變免申報繳納契稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/wM0gPnP",
+      "date": "2026-12-23",
+      "source": "臺中市政府地方稅務局文心分局"
+    },
+    {
+      "title": "經法院判決確定之侵占車，牌照稅得以侵占人為課徵對象",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/KDLjgKV",
+      "date": "2026-12-23",
+      "source": "臺中市政府地方稅務局"
     },
     {
       "title": "同時出售多處自用住宅用地，也有機會適用土地增值稅10%優惠稅率！",
@@ -73,24 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/WpNL9vm",
       "date": "2026-12-21",
       "source": "財政部財政資訊中心"
-    },
-    {
-      "title": "115年地價稅「輕鬆繳稅馬上PAY」得獎名單出爐囉！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/70a9L5g",
-      "date": "2026-12-21",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "房屋課稅月數可能超過12個月？稅務局為您解惑！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/ljP5LA",
-      "date": "2026-12-21",
-      "source": "臺中市政府地方稅務局文心分局"
-    },
-    {
-      "title": "宜蘭縣政府財政稅務局羅東分局喬遷 自115年12月21日起於宜蘭縣第二行政中心為您服務",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/aVNvExK",
-      "date": "2026-12-21",
-      "source": "宜蘭縣政府財政稅務局"
     }
   ]
 };
