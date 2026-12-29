@@ -1,12 +1,66 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-28 08:30",
+  "updated": "2026-12-29 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "116年元月起稅務局將展開視為農地不課徵土增稅列管案件抽查作業",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/138KWom",
+      "date": "2026-12-28",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "同縣市遷址免奔波！印花稅彙總繳納申請程序大簡化，網路帳號自動轉移、憑證可合併申報",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/NqBqO53",
+      "date": "2026-12-28",
+      "source": "屏東縣政府財稅局"
+    },
+    {
+      "title": "MyData神助攻＋AI智能導引！ 宜蘭財稅局線上申請新系統12月30日正式啟用",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/WPlVV2P",
+      "date": "2026-12-28",
+      "source": "宜蘭縣政府財政稅務局"
+    },
+    {
+      "title": "同性婚姻關係雙方親屬得適用房屋稅自用住宅優惠稅率",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/xaLkW5m",
+      "date": "2026-12-28",
+      "source": "臺中市政府地方稅務局東山分局"
+    },
+    {
+      "title": "房屋因繼承取得，需重新申請自住稅率",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/lEZMvDb",
+      "date": "2026-12-28",
+      "source": "臺中市政府地方稅務局東山分局"
+    },
+    {
+      "title": "116年1月1日東港分局於南州運動公園設立攤位租稅宣導",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3DEzgOJ",
+      "date": "2026-12-28",
+      "source": "屏東縣政府財稅局"
+    },
+    {
+      "title": "小稅猴「雲端發票福利站」116年兌換活動來囉！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/p7nY0W",
+      "date": "2026-12-28",
+      "source": "屏東縣政府財稅局"
+    },
+    {
+      "title": "新年度即將到來，約定轉帳繳稅請把握開徵2個月前申辦！",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/KjW8PO",
+      "date": "2026-12-28",
+      "source": "屏東縣政府財稅局"
+    },
+    {
+      "title": "地價稅單逾期如何繳?利用Paytax繳納省時又便利!",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/LWpqjoV",
+      "date": "2026-12-28",
+      "source": "屏東縣政府財稅局"
     },
     {
       "title": "防堵租稅漏洞!稅務局展開土增稅自用住宅優惠案件清查  違規將追補稅款",
@@ -37,60 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/nNPQAZm",
       "date": "2026-12-24",
       "source": "雲林縣稅務局"
-    },
-    {
-      "title": "供身心障礙者使用的車輛，免稅以2,400CC為上限",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/jWlMl1J",
-      "date": "2026-12-24",
-      "source": "雲林縣稅務局"
-    },
-    {
-      "title": "夫妻間贈與房屋，仍要申報契稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zVWYPDe",
-      "date": "2026-12-24",
-      "source": "雲林縣稅務局"
-    },
-    {
-      "title": "房屋新建、增建或改建，房屋稅怎麼算？完工時間是關鍵",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/JMPB2Y0",
-      "date": "2026-12-24",
-      "source": "雲林縣稅務局"
-    },
-    {
-      "title": "房東主動申報出租房屋 節省房屋稅至少一半",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/mW6o0EW",
-      "date": "2026-12-24",
-      "source": "臺中市政府地方稅務局沙鹿分局"
-    },
-    {
-      "title": "土地增值稅重購退稅勿踩地雷",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/WGRjqxY",
-      "date": "2026-12-24",
-      "source": "臺中市政府地方稅務局民權分局"
-    },
-    {
-      "title": "房屋拆除應申報註銷稅籍停止課徵房屋稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/qO9ggDp",
-      "date": "2026-12-24",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "同筆農地分次移轉，須重新申請農用證明才可申辦不課徵土地增值稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Kj0Y13p",
-      "date": "2026-12-24",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "頂樓加裝太陽能光電板，符合條件者免課房屋稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/6w5lYEM",
-      "date": "2026-12-24",
-      "source": "彰化縣地方稅務局"
-    },
-    {
-      "title": "欠稅移送執行後收到傳繳通知書請儘速繳納",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/Bl6N72x",
-      "date": "2026-12-24",
-      "source": "彰化縣地方稅務局"
     }
   ]
 };
