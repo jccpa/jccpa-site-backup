@@ -1,12 +1,30 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-29 08:30",
+  "updated": "2026-12-30 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "政府機關核發產權移轉證明書免繳印花稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/zxvREOb",
+      "date": "2026-12-29",
+      "source": "花蓮縣地方稅務局"
+    },
+    {
+      "title": "移轉未辦保存登記之房屋免納印花稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/z1vGRL3",
+      "date": "2026-12-29",
+      "source": "臺中市政府地方稅務局東勢分局"
+    },
+    {
+      "title": "他益信託也能省稅！配偶或直系親屬為受益人 符合條件可享房屋稅自住稅率",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/DnEQq21",
+      "date": "2026-12-29",
+      "source": "嘉義縣財政稅務局"
     },
     {
       "title": "116年元月起稅務局將展開視為農地不課徵土增稅列管案件抽查作業",
@@ -71,24 +89,6 @@ window.TAX_NEWS = {
     {
       "title": "租賃契約註記金額並簽章以示收訖，已兼具銀錢收據性質，應課徵印花稅",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/VbB5o0r",
-      "date": "2026-12-24",
-      "source": "雲林縣稅務局"
-    },
-    {
-      "title": "直撥退稅真便利　條碼一掃就搞定",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/ajxbmO9",
-      "date": "2026-12-24",
-      "source": "雲林縣稅務局"
-    },
-    {
-      "title": "土地增值稅自用住宅用地「出售前一年內」如何認定？",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7vQpEM3",
-      "date": "2026-12-24",
-      "source": "雲林縣稅務局"
-    },
-    {
-      "title": "落實婚姻平權，同性婚姻家庭地價稅可適用自用住宅優惠稅率",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/nNPQAZm",
       "date": "2026-12-24",
       "source": "雲林縣稅務局"
     }
