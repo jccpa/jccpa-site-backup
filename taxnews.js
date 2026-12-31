@@ -1,12 +1,48 @@
 window.TAX_NEWS = {
-  "updated": "2026-12-30 08:30",
+  "updated": "2026-12-31 08:30",
   "count": 15,
   "news": [
     {
       "title": "稅務Tempo趴 創意你來拍！短影音競賽活動嗨翻登場",
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/7rqzrQg",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "新竹縣政府稅務局"
+    },
+    {
+      "title": "非都市土地供公共設施使用，可申請免徵土地增值稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/RqPK6K5",
+      "date": "2026-12-31",
+      "source": "臺中市政府地方稅務局大屯分局"
+    },
+    {
+      "title": "房屋出租要報稅？AI即時解答　北市節稅服務即時又貼心",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/mwn3zMw",
+      "date": "2026-12-30",
+      "source": "臺北市稅捐稽徵處"
+    },
+    {
+      "title": "繼承取得自住用房屋，應重新申報房屋稅優惠稅率",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/PenjNOq",
+      "date": "2026-12-30",
+      "source": "彰化縣地方稅務局"
+    },
+    {
+      "title": "上網試算土地增值稅真方便",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/PpYk2r3",
+      "date": "2026-12-30",
+      "source": "彰化縣地方稅務局"
+    },
+    {
+      "title": "配偶相互贈與房地，請記得申報繳納契稅",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/JDEwYpm",
+      "date": "2026-12-30",
+      "source": "彰化縣地方稅務局"
+    },
+    {
+      "title": "欠稅未繳被移送執行可能遭扣押薪津",
+      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/QvNZkkK",
+      "date": "2026-12-30",
+      "source": "臺中市政府地方稅務局東勢分局"
     },
     {
       "title": "政府機關核發產權移轉證明書免繳印花稅",
@@ -55,42 +91,6 @@ window.TAX_NEWS = {
       "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/lEZMvDb",
       "date": "2026-12-28",
       "source": "臺中市政府地方稅務局東山分局"
-    },
-    {
-      "title": "116年1月1日東港分局於南州運動公園設立攤位租稅宣導",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/3DEzgOJ",
-      "date": "2026-12-28",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "小稅猴「雲端發票福利站」116年兌換活動來囉！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/p7nY0W",
-      "date": "2026-12-28",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "新年度即將到來，約定轉帳繳稅請把握開徵2個月前申辦！",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/KjW8PO",
-      "date": "2026-12-28",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "地價稅單逾期如何繳?利用Paytax繳納省時又便利!",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/LWpqjoV",
-      "date": "2026-12-28",
-      "source": "屏東縣政府財稅局"
-    },
-    {
-      "title": "防堵租稅漏洞!稅務局展開土增稅自用住宅優惠案件清查  違規將追補稅款",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/vbr6NRq",
-      "date": "2026-12-24",
-      "source": "花蓮縣地方稅務局"
-    },
-    {
-      "title": "租賃契約註記金額並簽章以示收訖，已兼具銀錢收據性質，應課徵印花稅",
-      "link": "https://www.etax.nat.gov.tw/etwmain/announcement/news/VbB5o0r",
-      "date": "2026-12-24",
-      "source": "雲林縣稅務局"
     }
   ]
 };
